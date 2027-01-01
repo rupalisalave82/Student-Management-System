@@ -73,6 +73,32 @@ CREATE TABLE students (
 4. Run `ConnectionTest.java` to verify the connection.
 5. Run `Main.java` to start the application.
 
+
+## Application Screenshots
+
+### Main Menu
+![Main Menu](screenshots/01-main-menu.png)
+
+### View Students
+![View Students](screenshots/02-view-students.png)
+
+### Search Student
+![Search Student](screenshots/03-search-student.png)
+
+### Add Student
+![Add Student](screenshots/04-add-student.png)
+
+### Update Student
+![Update Student](screenshots/05-update-student.png)
+
+### Delete Student
+![Delete Student](screenshots/06-delete-student.png)
+
+
+
+
+
+
 ## Author
 
 Rupali Salave
