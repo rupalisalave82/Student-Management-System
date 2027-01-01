@@ -1,0 +1,31 @@
+package com.studentmanagement;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class DBConnection 
+{
+	public static Connection getConnection()
+	{
+		String url="jdbc:mysql://localhost:3306/student_management";
+		String username= "root";
+		String password = System.getenv("DB_PASSWORD");
+		
+		try
+		{
+			Connection con = DriverManager.getConnection(url,username,password);
+			
+			System.out.println("Database Connected Successfully!");
+			
+			return con;
+		}
+		
+		catch(Exception e )
+		{
+			System.out.println("Database Connection Failed!");
+			e.printStackTrace();
+			return null;
+		}
+	}
+
+}
